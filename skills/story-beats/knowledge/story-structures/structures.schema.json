@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Story structures data (Content Team)",
+  "description": "Beat timing rules the schema cannot express (first beat starts at 0, beats are contiguous, the last beat ends at standard_duration_s) are checked by `python3 tools/beats.py validate`.",
+  "type": "object",
+  "required": ["schema_version", "scaling_rule", "roles", "structures", "principles"],
+  "$defs": {
+    "text": { "type": "string", "minLength": 1 },
+    "role": { "enum": ["hook", "value", "tension", "proof", "close"] }
+  },
+  "properties": {
+    "schema_version": { "const": 2 },
+    "source": { "type": "string" },
+    "scaling_rule": { "type": "string" },
+    "roles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name_en", "name_th", "viewer_gets"],
+        "properties": {
+          "id": { "$ref": "#/$defs/role" },
+          "name_en": { "type": "string" },
+          "name_th": { "type": "string" },
+          "viewer_gets": { "type": "string" }
+        }
+      }
+    },
+    "structures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "no", "name", "title_th", "goal_th", "use_when_th", "standard_duration_s", "wraps_other", "beats"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "no": { "type": "integer" },
+          "name": { "type": "string" },
+          "title_th": { "type": "string" },
+          "goal_th": { "type": "string" },
+          "use_when_th": { "type": "string" },
+          "standard_duration_s": { "type": "number", "exclusiveMinimum": 0 },
+          "wraps_other": { "type": "boolean" },
+          "beats": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["order", "name", "role", "start_s", "end_s", "pct", "goal_th", "example_th"],
+              "properties": {
+                "order": { "type": "integer" },
+                "name": { "type": "string" },
+                "role": { "$ref": "#/$defs/role" },
+                "start_s": { "type": "number", "minimum": 0 },
+                "end_s": { "type": "number" },
+                "pct": { "type": "integer" },
+                "goal_th": { "type": "string" },
+                "example_th": { "type": "string" }
+              }
+            }
+          },
+          "short_version": {
+            "type": "object",
+            "required": ["beat_orders", "duration_min_s", "duration_max_s", "note_th"],
+            "properties": {
+              "beat_orders": { "type": "array", "items": { "type": "integer" }, "minItems": 1 },
+              "duration_min_s": { "type": "number" },
+              "duration_max_s": { "type": "number" },
+              "note_th": { "type": "string" }
+            }
+          },
+          "fill_template_th": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+          "techniques_th": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+          "sales_kit": {
+            "type": "object",
+            "required": ["seven_day_plan", "techniques", "page_formats", "discovery_questions"],
+            "properties": {
+              "seven_day_plan": {
+                "type": "array",
+                "items": { "type": "object", "required": ["day_th", "angle_th", "doubt_th", "goal_th", "example_th"] }
+              },
+              "techniques": {
+                "type": "array",
+                "items": { "type": "object", "required": ["no", "name_th", "angle_th", "template_th", "example_th"] }
+              },
+              "page_formats": {
+                "type": "array",
+                "items": { "type": "object", "required": ["no", "name_th", "funnel", "template_th"] }
+              },
+              "discovery_questions": {
+                "type": "array",
+                "items": { "type": "object", "required": ["no", "question_th", "learn_th", "fits_th", "template_th", "example_th"] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "goal_map_extra": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["goal_th", "structure_ids", "note_th"],
+        "properties": {
+          "goal_th": { "type": "string" },
+          "structure_ids": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "note_th": { "type": "string" }
+        }
+      }
+    },
+    "proof_stack_steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["order", "title_th", "how_th"],
+        "properties": {
+          "order": { "type": "integer" },
+          "title_th": { "type": "string" },
+          "how_th": { "type": "string" }
+        }
+      }
+    },
+    "principles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["no", "title_th", "how_th", "self_check_th"]
+      }
+    }
+  }
+}

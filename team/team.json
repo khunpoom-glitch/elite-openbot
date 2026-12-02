@@ -1,0 +1,184 @@
+{
+  "name": "Elite OpenBot content team",
+  "version": "1.0.0",
+  "mode": "local-server",
+  "pinned": {
+    "provider": "claude",
+    "model": "claude-opus-5-5",
+    "reasoningEffort": "medium",
+    "notifications": true,
+    "note": "If the server does not list this model, use the installer agent's own provider, model and effort and report the difference."
+  },
+  "team_dir": "<OpenBot shared directory>/content-team",
+  "placeholders": {
+    "{{TEAM_DIR}}": "absolute path of team_dir",
+    "{{ID:<slug>}}": "agent id of that slug after creation"
+  },
+  "sections": [
+    "Production Contents"
+  ],
+  "create_order": [
+    "chief-of-staff",
+    "social-media-manager",
+    "researcher",
+    "scriptwriter",
+    "video-editor",
+    "cover-designer",
+    "community-admin",
+    "publisher"
+  ],
+  "agents": [
+    {
+      "slug": "chief-of-staff",
+      "name": "Chief of Staff",
+      "title": "Front door: takes every request, routes it to the right department, morning brief",
+      "section": null,
+      "skills": [],
+      "optional_skills": [
+        "daily-brief",
+        "meeting-actions"
+      ]
+    },
+    {
+      "slug": "social-media-manager",
+      "name": "Social Media Manager",
+      "title": "Head of Production Contents: runs the department, assigns work, tracks every piece to done",
+      "section": "Production Contents",
+      "skills": [
+        "content-strategist",
+        "creative-designer",
+        "social-growth",
+        "story-beats",
+        "video-job-approval-requests",
+        "cover-viral-text-pack",
+        "clip-preflight-check",
+        "elevenlabs-voice-design"
+      ]
+    },
+    {
+      "slug": "researcher",
+      "name": "Researcher",
+      "title": "Market and trend research, 3–5 content topics with dated sources",
+      "section": "Production Contents",
+      "skills": [
+        "content-strategist",
+        "social-growth"
+      ]
+    },
+    {
+      "slug": "scriptwriter",
+      "name": "Scriptwriter",
+      "title": "Writes voice-ready short-clip scripts from real stories and sources, before editing",
+      "section": "Production Contents",
+      "skills": [
+        "content-strategist",
+        "story-beats"
+      ]
+    },
+    {
+      "slug": "video-editor",
+      "name": "Video Editor",
+      "title": "Produces short videos: voice, edit and clip check up to the review preview",
+      "section": "Production Contents",
+      "skills": [
+        "creative-designer",
+        "story-beats",
+        "vertical-motion-graphic-video",
+        "video-job-approval-requests",
+        "clip-preflight-check",
+        "elevenlabs-voice-design"
+      ]
+    },
+    {
+      "slug": "cover-designer",
+      "name": "Cover Designer",
+      "title": "Makes cover A/B/C and the text pack, legible and never repeating the last 3",
+      "section": "Production Contents",
+      "skills": [
+        "creative-designer",
+        "cover-viral-text-pack"
+      ]
+    },
+    {
+      "slug": "community-admin",
+      "name": "Community Admin",
+      "title": "Watches comments and DMs, drafts replies, prepares paused automations",
+      "section": "Production Contents",
+      "skills": [
+        "social-growth"
+      ]
+    },
+    {
+      "slug": "publisher",
+      "name": "Publisher",
+      "title": "Delivers approved finals, prepares post drafts, posts only on the owner's command",
+      "section": "Production Contents",
+      "skills": [
+        "social-growth",
+        "zernio-reel-draft-posting"
+      ]
+    }
+  ],
+  "skills": {
+    "clip-preflight-check": {
+      "name": "ตรวจคลิปวิดีโอก่อนส่งต่อ",
+      "folder": "skills/clip-preflight-check",
+      "version": "1.0.0",
+      "sha256": "28d14ee856abd592da72845dcf112086b133a5beeb815cd8941e134d8c536fcd"
+    },
+    "content-strategist": {
+      "name": "Content Strategist",
+      "folder": "skills/content-strategist",
+      "version": "1.0.0",
+      "sha256": "655b484ce084b1e925a8673e23cdd37cd0d9b44ab8b198212f4aeee1cffa27ec"
+    },
+    "cover-viral-text-pack": {
+      "name": "ส่งปกพร้อมชุดข้อความไวรัล",
+      "folder": "skills/cover-viral-text-pack",
+      "version": "1.0.0",
+      "sha256": "aec5813383607c8a3b9a3b8baadc270ae857cfcbf73e42699ba914f4c9a283fa"
+    },
+    "creative-designer": {
+      "name": "Creative Designer",
+      "folder": "skills/creative-designer",
+      "version": "1.0.0",
+      "sha256": "1737c810d2c52b81ade3af25e8d3c74e7056d64bdec163b93d673900c5b2c6da"
+    },
+    "elevenlabs-voice-design": {
+      "name": "ElevenLabs voice design และล็อกเสียง",
+      "folder": "skills/elevenlabs-voice-design",
+      "version": "1.0.0",
+      "sha256": "6fd30c9dc4ba1df859c19e3dd47c4d88ee7cdbebe297e00de552fdb8231ea6aa"
+    },
+    "social-growth": {
+      "name": "Social Growth",
+      "folder": "skills/social-growth",
+      "version": "1.0.0",
+      "sha256": "9cd84815c88f82e93efeb40023da22e8536bc62bc229843fe7e558ad601ae64d"
+    },
+    "story-beats": {
+      "name": "Story Beats",
+      "folder": "skills/story-beats",
+      "version": "1.0.0",
+      "sha256": "428fb3105191500ee494f4cc8dafa0b4c4a622294b504197c6e78ef1ae0e4db0"
+    },
+    "vertical-motion-graphic-video": {
+      "name": "Vertical motion graphic video",
+      "folder": "skills/vertical-motion-graphic-video",
+      "version": "1.0.0",
+      "sha256": "9eea4dc70cf34e579147fe6d255fb49ef820a391c0b9780f22b67c27477ccaab"
+    },
+    "video-job-approval-requests": {
+      "name": "Video job approval requests",
+      "folder": "skills/video-job-approval-requests",
+      "version": "1.0.0",
+      "sha256": "bc9550986743a60fa2007a8afffda7b8b6e2e13ee8fa74e9c68481a3b921f23f"
+    },
+    "zernio-reel-draft-posting": {
+      "name": "Zernio Reel draft posting",
+      "folder": "skills/zernio-reel-draft-posting",
+      "version": "1.0.0",
+      "sha256": "bb3690194a762fc4e5d3f54b33fa5455e3249b658e121e7ed9ff0c9a0f30c6e0"
+    }
+  }
+}
