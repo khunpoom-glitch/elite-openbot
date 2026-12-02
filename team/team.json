@@ -1,6 +1,6 @@
 {
   "name": "Elite OpenBot content team",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "mode": "local-server",
   "pinned": {
     "provider": "claude",
@@ -45,7 +45,8 @@
         "access": "full",
         "computerUse": true,
         "notifications": true,
-        "browserProfile": "shared"
+        "browserProfile": "shared",
+        "sidebar_pin": true
       },
       "pinned_skills": {}
     },
@@ -71,7 +72,8 @@
         "access": "full",
         "computerUse": true,
         "notifications": true,
-        "browserProfile": "shared"
+        "browserProfile": "shared",
+        "sidebar_pin": true
       },
       "pinned_skills": {
         "content-strategist": "1.0.0",
@@ -100,7 +102,8 @@
         "access": "full",
         "computerUse": true,
         "notifications": true,
-        "browserProfile": "shared"
+        "browserProfile": "shared",
+        "sidebar_pin": false
       },
       "pinned_skills": {
         "content-strategist": "1.0.0",
@@ -123,7 +126,8 @@
         "access": "full",
         "computerUse": true,
         "notifications": true,
-        "browserProfile": "shared"
+        "browserProfile": "shared",
+        "sidebar_pin": false
       },
       "pinned_skills": {
         "content-strategist": "1.0.0",
@@ -150,7 +154,8 @@
         "access": "full",
         "computerUse": true,
         "notifications": true,
-        "browserProfile": "shared"
+        "browserProfile": "shared",
+        "sidebar_pin": false
       },
       "pinned_skills": {
         "creative-designer": "1.0.0",
@@ -177,7 +182,8 @@
         "access": "full",
         "computerUse": true,
         "notifications": true,
-        "browserProfile": "shared"
+        "browserProfile": "shared",
+        "sidebar_pin": false
       },
       "pinned_skills": {
         "creative-designer": "1.0.0",
@@ -199,7 +205,8 @@
         "access": "full",
         "computerUse": true,
         "notifications": true,
-        "browserProfile": "shared"
+        "browserProfile": "shared",
+        "sidebar_pin": false
       },
       "pinned_skills": {
         "social-growth": "1.0.0"
@@ -221,7 +228,8 @@
         "access": "full",
         "computerUse": true,
         "notifications": true,
-        "browserProfile": "shared"
+        "browserProfile": "shared",
+        "sidebar_pin": false
       },
       "pinned_skills": {
         "social-growth": "1.0.0",
@@ -290,5 +298,12 @@
       "version": "1.0.0",
       "sha256": "bb3690194a762fc4e5d3f54b33fa5455e3249b658e121e7ed9ff0c9a0f30c6e0"
     }
+  },
+  "sidebar_pins": {
+    "order": [
+      "chief-of-staff",
+      "social-media-manager"
+    ],
+    "note": "Pin these agents at the top of the sidebar, in this order. OpenBot has no agent tool for sidebar pins: the installer asks the owner to pin them from each agent's sidebar menu."
   }
 }

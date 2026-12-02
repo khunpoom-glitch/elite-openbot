@@ -18,7 +18,8 @@ Outcome: the 8 agents in `team/team.json`, with profiles from `team/agents/*.md`
 6. Replace placeholders in every profile and in the copied files: `{{TEAM_DIR}}` = absolute team folder path, `{{ID:<slug>}}` = that agent's id. Set each description with `openbot.update_profile` (max 2000 characters).
 7. Skills: for each folder in `skills/`, verify the sha256 in team.json, copy it into your workspace, register it with `openbot.create_skill` (or `openbot.revise_skill` when a skill with the same name exists), then `openbot.install_local_skill` on the agents listed for it. Install `optional_skills` only if the server already has them.
 8. `openbot.create_section` "Production Contents" (reuse if it exists) and `openbot.assign_agent_section` for every agent whose section is set. Chief of Staff stays outside.
-9. Offer, do not create, a weekday morning-brief routine for Chief of Staff.
+9. Sidebar pins: OpenBot has no agent tool for pinning. Ask the owner, in one short message, to pin these agents from each agent's sidebar menu, in this order: Chief of Staff, then Social Media Manager (`sidebar_pins` in team.json).
+10. Offer, do not create, a weekday morning-brief routine for Chief of Staff.
 
 ## Rules
 

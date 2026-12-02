@@ -25,6 +25,7 @@ A ready-made, brand-free content team for OpenBot, running on your own local ser
 2. ดาวน์โหลด repo นี้ (Code > Download ZIP) แล้วแนบไฟล์ zip ในแชตของบอทตัวแรก
 3. พิมพ์: `แตกไฟล์นี้ใน workspace ของคุณ แล้วทำตาม installer/SKILL.md เพื่อติดตั้งทีม`
 4. กดยืนยันในการ์ดที่ขึ้นมา
+5. ปักหมุดบอท 2 ตัวไว้บนสุดของแถบด้านข้าง เรียงตามนี้: **Chief of Staff** แล้วตามด้วย **Social Media Manager** (กดเมนูของบอทแต่ละตัวในแถบด้านข้าง)
 
 หลังติดตั้ง Social Media Manager จะถามข้อมูลแบรนด์ (ชื่อ กลุ่มเป้าหมาย น้ำเสียง สี ฟอนต์ แพลตฟอร์ม) ในงานแรก
 
