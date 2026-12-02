@@ -17,7 +17,7 @@ A ready-made, brand-free content team for OpenBot, running on your own local ser
 | Community Admin | สรุปคอมเมนต์และ DM ร่างคำตอบ |
 | Publisher | เตรียมร่างโพสต์ โพสต์เมื่อเจ้าของสั่งเท่านั้น |
 
-ค่าที่ pin ไว้ (`team/team.json`): Claude · `claude-opus-5-5` · effort `medium` และ skill ทุกตัวมี version กับ sha256
+บอททุกตัว pin ค่าไว้ใน `team/team.json`: Claude · `claude-opus-5-5` · effort `medium` · สิทธิ์ full · Computer Use · แจ้งเตือน และ skill ที่ใช้พร้อม version (skill ทุกตัวมี sha256)
 
 ## ติดตั้ง
 

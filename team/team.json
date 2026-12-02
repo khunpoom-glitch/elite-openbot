@@ -1,13 +1,13 @@
 {
   "name": "Elite OpenBot content team",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "mode": "local-server",
   "pinned": {
     "provider": "claude",
     "model": "claude-opus-5-5",
     "reasoningEffort": "medium",
     "notifications": true,
-    "note": "If the server does not list this model, use the installer agent's own provider, model and effort and report the difference."
+    "note": "Every agent carries its own pinned block. If the server does not list this model, use the installer agent's own provider, model and effort and report the difference. Only the owner can grant full access and Computer Use; ask the owner to turn them on if the server defaults differ."
   },
   "team_dir": "<OpenBot shared directory>/content-team",
   "placeholders": {
@@ -37,7 +37,17 @@
       "optional_skills": [
         "daily-brief",
         "meeting-actions"
-      ]
+      ],
+      "pinned": {
+        "provider": "claude",
+        "model": "claude-opus-5-5",
+        "reasoningEffort": "medium",
+        "access": "full",
+        "computerUse": true,
+        "notifications": true,
+        "browserProfile": "shared"
+      },
+      "pinned_skills": {}
     },
     {
       "slug": "social-media-manager",
@@ -53,7 +63,26 @@
         "cover-viral-text-pack",
         "clip-preflight-check",
         "elevenlabs-voice-design"
-      ]
+      ],
+      "pinned": {
+        "provider": "claude",
+        "model": "claude-opus-5-5",
+        "reasoningEffort": "medium",
+        "access": "full",
+        "computerUse": true,
+        "notifications": true,
+        "browserProfile": "shared"
+      },
+      "pinned_skills": {
+        "content-strategist": "1.0.0",
+        "creative-designer": "1.0.0",
+        "social-growth": "1.0.0",
+        "story-beats": "1.0.0",
+        "video-job-approval-requests": "1.0.0",
+        "cover-viral-text-pack": "1.0.0",
+        "clip-preflight-check": "1.0.0",
+        "elevenlabs-voice-design": "1.0.0"
+      }
     },
     {
       "slug": "researcher",
@@ -63,7 +92,20 @@
       "skills": [
         "content-strategist",
         "social-growth"
-      ]
+      ],
+      "pinned": {
+        "provider": "claude",
+        "model": "claude-opus-5-5",
+        "reasoningEffort": "medium",
+        "access": "full",
+        "computerUse": true,
+        "notifications": true,
+        "browserProfile": "shared"
+      },
+      "pinned_skills": {
+        "content-strategist": "1.0.0",
+        "social-growth": "1.0.0"
+      }
     },
     {
       "slug": "scriptwriter",
@@ -73,7 +115,20 @@
       "skills": [
         "content-strategist",
         "story-beats"
-      ]
+      ],
+      "pinned": {
+        "provider": "claude",
+        "model": "claude-opus-5-5",
+        "reasoningEffort": "medium",
+        "access": "full",
+        "computerUse": true,
+        "notifications": true,
+        "browserProfile": "shared"
+      },
+      "pinned_skills": {
+        "content-strategist": "1.0.0",
+        "story-beats": "1.0.0"
+      }
     },
     {
       "slug": "video-editor",
@@ -87,7 +142,24 @@
         "video-job-approval-requests",
         "clip-preflight-check",
         "elevenlabs-voice-design"
-      ]
+      ],
+      "pinned": {
+        "provider": "claude",
+        "model": "claude-opus-5-5",
+        "reasoningEffort": "medium",
+        "access": "full",
+        "computerUse": true,
+        "notifications": true,
+        "browserProfile": "shared"
+      },
+      "pinned_skills": {
+        "creative-designer": "1.0.0",
+        "story-beats": "1.0.0",
+        "vertical-motion-graphic-video": "1.0.0",
+        "video-job-approval-requests": "1.0.0",
+        "clip-preflight-check": "1.0.0",
+        "elevenlabs-voice-design": "1.0.0"
+      }
     },
     {
       "slug": "cover-designer",
@@ -97,7 +169,20 @@
       "skills": [
         "creative-designer",
         "cover-viral-text-pack"
-      ]
+      ],
+      "pinned": {
+        "provider": "claude",
+        "model": "claude-opus-5-5",
+        "reasoningEffort": "medium",
+        "access": "full",
+        "computerUse": true,
+        "notifications": true,
+        "browserProfile": "shared"
+      },
+      "pinned_skills": {
+        "creative-designer": "1.0.0",
+        "cover-viral-text-pack": "1.0.0"
+      }
     },
     {
       "slug": "community-admin",
@@ -106,7 +191,19 @@
       "section": "Production Contents",
       "skills": [
         "social-growth"
-      ]
+      ],
+      "pinned": {
+        "provider": "claude",
+        "model": "claude-opus-5-5",
+        "reasoningEffort": "medium",
+        "access": "full",
+        "computerUse": true,
+        "notifications": true,
+        "browserProfile": "shared"
+      },
+      "pinned_skills": {
+        "social-growth": "1.0.0"
+      }
     },
     {
       "slug": "publisher",
@@ -116,7 +213,20 @@
       "skills": [
         "social-growth",
         "zernio-reel-draft-posting"
-      ]
+      ],
+      "pinned": {
+        "provider": "claude",
+        "model": "claude-opus-5-5",
+        "reasoningEffort": "medium",
+        "access": "full",
+        "computerUse": true,
+        "notifications": true,
+        "browserProfile": "shared"
+      },
+      "pinned_skills": {
+        "social-growth": "1.0.0",
+        "zernio-reel-draft-posting": "1.0.0"
+      }
     }
   ],
   "skills": {

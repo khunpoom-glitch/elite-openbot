@@ -12,7 +12,7 @@ Outcome: the 8 agents in `team/team.json`, with profiles from `team/agents/*.md`
 
 1. Read `team/team.json`. Confirm once with the owner in one card: 8 agents, names and titles, pinned model, team folder path. Nothing is posted or sent. Ask whether to rename; keep the roles.
 2. `openbot.list_agents`: skip an agent that already has the same name and title (no duplicates). If another team already uses a role name, keep this team's names and rely on ids (rule 9).
-3. Model: call `openbot.list_models`. Use `pinned` from team.json when listed; else use your own provider, model and effort and report the difference.
+3. Pin each agent: call `openbot.list_models`, then for every agent apply its `pinned` block from team.json with `openbot.update_profile` (provider, model, reasoningEffort, notifications) and its `pinned_skills` versions. If the model is not listed, use your own and report the difference. Access `full` and Computer Use can only be turned on by the owner: if they are off, list the agents and ask the owner to turn them on.
 4. Create the team folder `<shared dir>/content-team/`. Copy `team/TEAM_RULES.md`, `team/PLAYBOOK.md`, `tools/` and every file in `team/templates/` into it. If a file exists, show the difference and ask before overwriting.
 5. Create agents in `create_order` with `openbot.create_agent` (name, title, first task "Read your profile and reply ready in one line; do not start work"). Record each id.
 6. Replace placeholders in every profile and in the copied files: `{{TEAM_DIR}}` = absolute team folder path, `{{ID:<slug>}}` = that agent's id. Set each description with `openbot.update_profile` (max 2000 characters).
